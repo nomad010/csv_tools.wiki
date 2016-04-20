@@ -37,3 +37,5 @@ which means T<sub>CPU</sub> is about 0.5s for the the app. The actual figure rep
 * Any improvements to the program can only really affect I. Decreasing it to 5 cycles per byte would yield approximately 0.1 of a second improvement. Decreasing it to one would yield approximately 0.42 seconds improvement.
 
 * I is significantly closer to what the program is doing and could probably be worked out by looking at the code  on a case by case basis.
+
+I feel that an optimistic upper bound for this problem should be roughly 2 cycles per byte on average. This is roughly 3x faster than the system currently performs
